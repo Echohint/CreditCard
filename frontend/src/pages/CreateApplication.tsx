@@ -103,9 +103,9 @@ export const CreateApplication: React.FC = () => {
       case 2:
         return <AddressIncomeStep formData={formData} onChange={handleChange} />;
       case 3:
-        return <DocumentUploadStep formData={formData} onChange={handleChange} files={files} setFiles={setFiles} />;
-      case 4:
         return <OfferStep formData={formData} onChange={handleChange} />;
+      case 4:
+        return <DocumentUploadStep formData={formData} onChange={handleChange} files={files} setFiles={setFiles} />;
       case 5:
         return <ReviewSubmitStep formData={formData} />;
       default:
@@ -172,7 +172,7 @@ export const CreateApplication: React.FC = () => {
                   {step > s ? <Check size={16} /> : s}
                 </div>
                 <span className="wizard-step-text" style={{ fontSize: '12px', color: step >= s ? 'var(--brand-dark)' : '#94a3b8', fontWeight: step === s ? 'bold' : 'normal', textAlign: 'center' }}>
-                  {s === 1 ? 'Customer Details' : s === 2 ? 'Address & Income' : s === 3 ? 'Documents' : s === 4 ? 'Offers' : 'Review & Submit'}
+                  {s === 1 ? 'Customer Details' : s === 2 ? 'Address & Income' : s === 3 ? 'Offers' : s === 4 ? 'Documents' : 'Review & Submit'}
                 </span>
               </div>
             ))}
