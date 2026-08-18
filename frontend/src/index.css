@@ -1,0 +1,33 @@
+:root {
+  --brand-navy: #001E8C;
+  --brand-blue: #0473EA;
+  --brand-cyan: #52DAFF;
+  --brand-green: #38D200;
+  --brand-darkGreen: #05561C;
+  --brand-lightGreen: #82F028;
+  --brand-red: #D50000;
+  --brand-orange: #F98764;
+  --brand-yellow: #FFC120;
+  --brand-purple: #7D17F2;
+  --brand-lightBlue: #7BB6F5;
+  --brand-paleGreen: #CDF4BF;
+  --brand-veryLightBlue: #C3DEFA;
+  --brand-gradient: linear-gradient(90deg, var(--brand-blue) 0%, var(--brand-green) 100%);
+  --brand-white: #FFFFFF;
+  --brand-lightGray: #D4D4D4;
+  --brand-darkGray: #525355;
+  --brand-darkNavy: #020B43;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #F4F5F7;
+  color: var(--brand-darkGray);
+  -webkit-font-smoothing: antialiased;
+}
